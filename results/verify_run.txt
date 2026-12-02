@@ -1,0 +1,15 @@
+{'n': 1, 'checked': 4, 'feasible': 4, 'infeasible': 0}
+{'n': 2, 'checked': 21, 'feasible': 19, 'infeasible': 2}
+{'n': 3, 'checked': 120, 'feasible': 100, 'infeasible': 20}
+{'n': 4, 'checked': 715, 'feasible': 564, 'infeasible': 151}
+{'n': 5, 'checked': 4368, 'feasible': 3305, 'infeasible': 1063}
+{'n': 6, 'checked': 27132, 'feasible': 19852, 'infeasible': 7280}
+{'n': 8, 'checked': 50, 'feasible': 39, 'infeasible': 11, 'exact_assignment_crosscheck': True, 'maxstates': 56}
+{'n': 12, 'checked': 50, 'feasible': 28, 'infeasible': 22, 'exact_assignment_crosscheck': True, 'maxstates': 143}
+{'n': 20, 'checked': 50, 'feasible': 32, 'infeasible': 18, 'exact_assignment_crosscheck': False, 'maxstates': 2204}
+{'n': 30, 'checked': 50, 'feasible': 34, 'infeasible': 16, 'exact_assignment_crosscheck': False, 'maxstates': 7360}
+witness {'d': (1, 4, 5, 6, 6, 7), 'schedule': [0, 0, 4, 1, 2, 3, 5, 1, 4, 2, 3, 5]}
+CPU seconds 2.0166347489999996
+real 2.85
+user 2.95
+sys 0.30
